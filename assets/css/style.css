@@ -1,0 +1,220 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+
+    /* Fondo degradado */
+    background: linear-gradient(
+        135deg,
+        #e8d5ff,
+        #ffd6e7
+    );
+
+    min-height: 100vh;
+    color: #2d2140;
+}
+
+
+/* Contenedor principal */
+
+main {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+}
+
+
+/* Contenedor del conversor */
+
+.converter-container {
+    max-width: 1000px;
+    width: 100%;
+}
+
+
+/* Título */
+
+h1 {
+    font-weight: 700;
+    color: #4b2e63;
+
+    margin-bottom: 35px !important;
+}
+
+
+/* Tarjetas */
+
+.card {
+    border: none;
+    border-radius: 20px;
+
+    background-color: rgba(255, 255, 255, 0.95);
+
+    box-shadow: 0 15px 35px rgba(75, 46, 99, 0.15);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* Efecto al pasar el mouse */
+
+.card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 20px 40px rgba(75, 46, 99, 0.2);
+}
+
+
+/* Labels */
+
+.form-label {
+    font-weight: 500;
+    color: #4b2e63;
+}
+
+
+/* Inputs */
+
+.form-control,
+.form-select {
+
+    min-height: 48px;
+
+    border-radius: 10px;
+
+    border: 1px solid #d8c5e8;
+
+    background-color: #fff;
+
+    color: #3c2a4d;
+}
+
+
+/* Cuando seleccionamos el input */
+
+.form-control:focus,
+.form-select:focus {
+
+    border-color: #a56cc1;
+
+    box-shadow:
+        0 0 0 0.2rem rgba(165, 108, 193, 0.2);
+}
+
+
+/* Botón */
+
+#btnConvertir {
+
+    min-height: 48px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-weight: 600;
+
+    background: linear-gradient(
+        135deg,
+        #8e44ad,
+        #d65db1
+    );
+
+    transition: all 0.3s ease;
+}
+
+
+/* Hover botón */
+
+#btnConvertir:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(142, 68, 173, 0.3);
+}
+
+
+/* Resultado */
+
+#resultado {
+
+    min-height: 100px;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    background-color: #faf7fd;
+}
+
+
+/* Título del resultado */
+
+#resultado h3 {
+
+    color: #8e44ad;
+
+    font-weight: 600;
+}
+
+
+/* Resultado principal */
+
+#resultado .fs-4 {
+
+    color: #4b2e63;
+}
+
+
+/* Gráfico */
+
+.chart-container {
+
+    position: relative;
+
+    height: 300px;
+
+    width: 100%;
+}
+
+
+/* Título del gráfico */
+
+.card h2 {
+
+    color: #4b2e63;
+
+    font-weight: 600;
+}
+
+
+/* Responsive */
+
+@media (max-width: 767px) {
+
+    main {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        border-radius: 16px;
+    }
+
+    .chart-container {
+        height: 250px;
+    }
+}
+
